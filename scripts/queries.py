@@ -474,7 +474,8 @@ def parse_loki_results(results):
 
 def count_alerts(day_obs_string):
     """Query alert stream increase over a day_obs"""
-    url = "https://prometheus.slac.stanford.edu/api/v1/query_range"
+    # Temporary IP pending auth token or service account
+    url = "http://10.105.73.210:9090/api/v1/query_range"
 
     start, end = get_start_end(day_obs_string)
     topic = "lsst-alerts-v11"
