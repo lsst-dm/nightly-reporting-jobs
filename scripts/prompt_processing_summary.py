@@ -25,7 +25,7 @@ INSTRUMENT_CONFIG = {
     "LSSTCam": {
         "detectors": 189,
         "off": 20,
-        "survey": "BLOCK-407",
+        "survey": "BLOCK-430",
     },
     "LSSTComCam": {
         "detectors": 9,
@@ -899,6 +899,7 @@ if __name__ == "__main__":
         "BLOCK-417",
         "BLOCK-419",
         "BLOCK-421",
+        "BLOCK-430",
         "BLOCK-T698",
         "BLOCK-T703",
         "BLOCK-T704",
