@@ -24,7 +24,7 @@ from queries import (
 INSTRUMENT_CONFIG = {
     "LSSTCam": {
         "detectors": 189,
-        "off": 20,
+        "off": 17,
         "survey": "BLOCK-430",
     },
     "LSSTComCam": {
