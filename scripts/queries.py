@@ -489,7 +489,11 @@ def count_alerts(day_obs_string):
     }
 
     # Make a request to the Prometheus API
-    response = requests.get(url, params=params)
+    try:
+        response = requests.get(url, params=params)
+    except requests.exceptions.RequestException as e:
+        _log.error("Prometheus request failed; skipping alert count: %s", e)
+        return None
 
     if response.status_code == 200:
         data = response.json()
